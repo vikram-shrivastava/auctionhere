@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "src/app/api/admin/players/route.js", "src/app/page.jsx"  ],
   "exclude": ["node_modules"]
 }
